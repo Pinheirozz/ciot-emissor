@@ -14,7 +14,7 @@ bugs conhecidos da API mapeados.
 
 ### 1. Clone esse repo
 ```bash
-git clone https://github.com/gabrielppcgomes108-pixel/ciot-emissor.git ~/ciot-emissor
+git clone https://github.com/pinheirozz/ciot-emissor.git ~/ciot-emissor
 ```
 
 ### 2. Faça o symlink pro Claude Code reconhecer o agente
